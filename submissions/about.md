@@ -1,0 +1,5 @@
+- **GitHub username:** [@Shaurya818](https://github.com/Shaurya818)
+- **A tool I use:** [CPython](https://github.com/python/cpython)
+- **Its license:** PSF License v2
+- **Link to its license file:** [LICENSE](https://github.com/python/cpython/blob/main/LICENSE)
+- **One thing its CONTRIBUTING file asks:** Read the Python Developer's Guide before contributing to learn how to set up your environment, build CPython from source, run the test suite, and properly submit a pull request—and keep any discussions not directly related to a pull request's code on GitHub Issues.
