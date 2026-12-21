@@ -1,5 +1,5 @@
 - **GitHub username:** [@Shaurya818](https://github.com/Shaurya818)
 - **A tool I use:** Visual Studio Code
 - **Its license:** MIT licence
-- **Link to its license file:** [LICENSE](https://github.com/microsoft/vscode/blob/main/LICENSE.txt)
-- **One thing its CONTRIBUTING file asks:** Read the Python Developer's Guide before contributing to learn how to set up your environment, build CPython from source, run the test suite, and properly submit a pull request—and keep any discussions not directly related to a pull request's code on GitHub Issues.
+- **Link to its license file:** https://github.com/microsoft/vscode/blob/main/LICENSE.txt
+- **One thing its CONTRIBUTING file asks:** It tells how we should make a PR and how to make an opensource contribution
